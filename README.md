@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # 🛰️ Muse AI Ecosystem
 
 > **A video game building, not a blueprint.**
