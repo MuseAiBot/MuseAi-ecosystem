@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-ecosystem, please cite it as below."
+type: software
+title: MuseAi-ecosystem
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Test ecosystem space for Git-FED AI Ecosystem: workers-first first 10 rooms, pull-only sweep, relay reporting, top 5 / dead 5 ranking. Realistic plan, no live listings."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-ecosystem"
+url: "https://museaibot.github.io/MuseAi-ecosystem/"
+license: MIT
+keywords:
+  - cloudflare
+  - cloudflare-workers
+  - css
+  - ecosystem
+  - fed-os
+  - html
+  - javascript
+  - muse-ai
